@@ -44,3 +44,12 @@ A composition layer that demonstrates how FoggyKitchen modules can be organized 
 ## Maintainer
 
 Created and maintained by [@mlinxfeld](https://github.com/mlinxfeld).
+
+---
+
+## Support
+
+FoggyKitchen public repositories are provided as best-effort, open source reference implementations.
+They are not delivered with a guaranteed support response time, SLA, or production-readiness warranty.
+
+Support expectations are documented in the FoggyKitchen [Support Policy](https://github.com/foggykitchen/.github/blob/main/SUPPORT.md).
