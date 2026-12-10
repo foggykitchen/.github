@@ -39,7 +39,7 @@ A composition layer that demonstrates how FoggyKitchen modules can be organized 
 
 - Website: https://foggykitchen.com
 - LinkedIn: https://www.linkedin.com/company/foggykitchen
-- YouTube: https://www.youtube.com/@foggykitchen639
+- YouTube: https://www.youtube.com/@foggykitchen
 
 ## Maintainer
 
